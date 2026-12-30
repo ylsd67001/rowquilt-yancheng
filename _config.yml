@@ -1,0 +1,7 @@
+exclude:
+  - README.md
+  - "*.cjs"
+  - "*.json"
+  - "*.cmd"
+  - node_modules
+  - .work

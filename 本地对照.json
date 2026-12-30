@@ -1,0 +1,413 @@
+{
+  "scope": "RowQuilt 自拟样表，本地规则与近邻分类对照。非平台记录。",
+  "method": "表头字符 TF-IDF 近邻加类型与冲突检查。保留明确对应，假定采纳所有允许项。人工待修正列包括未选和错选。",
+  "labels": [
+    "表头",
+    "预设答案",
+    "精确匹配",
+    "加本地近邻后"
+  ],
+  "all": [
+    {
+      "index": 0,
+      "raw": 5,
+      "assisted": 0,
+      "mistakes": 0,
+      "fields": [
+        [
+          "商品名称",
+          "Title",
+          "Title",
+          "Title"
+        ],
+        [
+          "商品厂牌名",
+          "Vendor",
+          "",
+          "Vendor"
+        ],
+        [
+          "吊牌参考价",
+          "Compare-at price",
+          "",
+          "Compare-at price"
+        ],
+        [
+          "本周零售价",
+          "Price",
+          "",
+          "Price"
+        ],
+        [
+          "供方货品编码",
+          "SKU",
+          "",
+          "SKU"
+        ],
+        [
+          "详情页路径",
+          "URL handle",
+          "",
+          "URL handle"
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "raw": 5,
+      "assisted": 0,
+      "mistakes": 0,
+      "fields": [
+        [
+          "URL handle",
+          "URL handle",
+          "URL handle",
+          "URL handle"
+        ],
+        [
+          "网店展示名称",
+          "Title",
+          "",
+          "Title"
+        ],
+        [
+          "签约供货商",
+          "Vendor",
+          "",
+          "Vendor"
+        ],
+        [
+          "日常划线价",
+          "Compare-at price",
+          "",
+          "Compare-at price"
+        ],
+        [
+          "对外售价",
+          "Price",
+          "",
+          "Price"
+        ],
+        [
+          "仓库货品编号",
+          "SKU",
+          "",
+          "SKU"
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "raw": 5,
+      "assisted": 0,
+      "mistakes": 0,
+      "fields": [
+        [
+          "SKU",
+          "SKU",
+          "SKU",
+          "SKU"
+        ],
+        [
+          "页面短路径",
+          "URL handle",
+          "",
+          "URL handle"
+        ],
+        [
+          "平台品名",
+          "Title",
+          "",
+          "Title"
+        ],
+        [
+          "厂牌注记",
+          "Vendor",
+          "",
+          "Vendor"
+        ],
+        [
+          "门市原价",
+          "Compare-at price",
+          "",
+          "Compare-at price"
+        ],
+        [
+          "本期成交价",
+          "Price",
+          "",
+          "Price"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "raw": 5,
+      "assisted": 0,
+      "mistakes": 0,
+      "fields": [
+        [
+          "单价",
+          "Price",
+          "Price",
+          "Price"
+        ],
+        [
+          "内部存货编码",
+          "SKU",
+          "",
+          "SKU"
+        ],
+        [
+          "独立站链接别名",
+          "URL handle",
+          "",
+          "URL handle"
+        ],
+        [
+          "宝贝主标题",
+          "Title",
+          "",
+          "Title"
+        ],
+        [
+          "品牌来源",
+          "Vendor",
+          "",
+          "Vendor"
+        ],
+        [
+          "商品吊牌价",
+          "Compare-at price",
+          "",
+          "Compare-at price"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "raw": 5,
+      "assisted": 0,
+      "mistakes": 0,
+      "fields": [
+        [
+          "Compare-at price",
+          "Compare-at price",
+          "Compare-at price",
+          "Compare-at price"
+        ],
+        [
+          "Selling price CNY",
+          "Price",
+          "",
+          "Price"
+        ],
+        [
+          "Seller item code",
+          "SKU",
+          "",
+          "SKU"
+        ],
+        [
+          "Store page slug",
+          "URL handle",
+          "",
+          "URL handle"
+        ],
+        [
+          "Item title",
+          "Title",
+          "",
+          "Title"
+        ],
+        [
+          "Maker label",
+          "Vendor",
+          "",
+          "Vendor"
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "raw": 5,
+      "assisted": 0,
+      "mistakes": 0,
+      "fields": [
+        [
+          "Vendor",
+          "Vendor",
+          "Vendor",
+          "Vendor"
+        ],
+        [
+          "Tag price USD",
+          "Compare-at price",
+          "",
+          "Compare-at price"
+        ],
+        [
+          "Web sale price",
+          "Price",
+          "",
+          "Price"
+        ],
+        [
+          "SKU code",
+          "SKU",
+          "",
+          "SKU"
+        ],
+        [
+          "Product URL key",
+          "URL handle",
+          "",
+          "URL handle"
+        ],
+        [
+          "Catalog display title",
+          "Title",
+          "",
+          "Title"
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "raw": 6,
+      "assisted": 4,
+      "mistakes": 0,
+      "fields": [
+        [
+          "陈列用名",
+          "Title",
+          "",
+          ""
+        ],
+        [
+          "厂商全名",
+          "Vendor",
+          "",
+          "Vendor"
+        ],
+        [
+          "划杠金额",
+          "Compare-at price",
+          "",
+          ""
+        ],
+        [
+          "当日实付",
+          "Price",
+          "",
+          ""
+        ],
+        [
+          "仓内货号",
+          "SKU",
+          "",
+          "SKU"
+        ],
+        [
+          "站点尾码",
+          "URL handle",
+          "",
+          ""
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "raw": 6,
+      "assisted": 5,
+      "mistakes": 0,
+      "fields": [
+        [
+          "Permalink key",
+          "URL handle",
+          "",
+          "URL handle"
+        ],
+        [
+          "Merchandise name",
+          "Title",
+          "",
+          ""
+        ],
+        [
+          "Trademark",
+          "Vendor",
+          "",
+          ""
+        ],
+        [
+          "Original retail price",
+          "Compare-at price",
+          "",
+          ""
+        ],
+        [
+          "Checkout value",
+          "Price",
+          "",
+          ""
+        ],
+        [
+          "Inventory ref",
+          "SKU",
+          "",
+          ""
+        ]
+      ]
+    }
+  ],
+  "raw": 42,
+  "assisted": 9,
+  "mistakes": 0,
+  "intercepted": 8,
+  "count": 48,
+  "additional": [
+    [
+      "供货成本价",
+      "7.50"
+    ],
+    [
+      "采购单价",
+      "3.00"
+    ],
+    [
+      "运费金额",
+      "2.50"
+    ],
+    [
+      "库存数量",
+      "120"
+    ],
+    [
+      "进货折扣价",
+      "9.00"
+    ],
+    [
+      "结算价",
+      "9.50"
+    ],
+    [
+      "wholesale price",
+      "2.60"
+    ],
+    [
+      "unit cost price",
+      "6.50"
+    ]
+  ],
+  "risk": [
+    {
+      "ref": "D6",
+      "value": "2.80",
+      "reference": "35.00",
+      "peers": 7,
+      "percent": "8%",
+      "usual": "80%"
+    }
+  ]
+}
